@@ -1,0 +1,172 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fafafa;
+  }
+  
+  header {
+    background: white;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #ddd;
+  }
+  
+  header .logo img {
+    height: 40px;
+  }
+  
+  nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    margin: 0;
+    padding: 0;
+  }
+  
+  nav ul li {
+    font-weight: 500;
+    color: #333;
+    cursor: pointer;
+  }
+  
+  nav ul li.active {
+    color: #e65100;
+    border-bottom: 2px solid #e65100;
+  }
+  
+  .post-btn {
+    border: 2px solid orange;
+    padding: 6px 12px;
+    border-radius: 6px;
+    color: orange;
+    cursor: pointer;
+  }
+  
+  .search-bar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 20px 40px;
+  }
+  
+  .search-bar input {
+    padding: 6px 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+  }
+  
+  .search-bar button {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 6px;
+    background: #333;
+    color: white;
+    cursor: pointer;
+  }
+  
+  .search-bar .history {
+    margin-left: auto;
+    color: orange;
+    font-weight: 500;
+  }
+  
+  .products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    padding: 20px 40px;
+    width: 1000px;
+    margin-left: 220px;
+  }
+  
+  .card {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    padding: 15px;
+    text-align: center;
+  }
+  
+  .card img {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+    margin-bottom: 10px;
+  }
+  
+  .card h3 {
+    font-size: 16px;
+    margin-bottom: 5px;
+  }
+  
+  .card .price {
+    font-weight: bold;
+    color: #ffb300;
+  }
+  
+  .card .stock {
+    font-size: 13px;
+    color: #555;
+  }
+  
+  footer {
+    text-align: center;
+    background: #ffffff;
+    color: white;
+    padding: 15px;
+    margin-top: 40px;
+  }
+  .wee{
+    margin-left: 60px;
+    margin-top: 20px;
+
+  }
+  .in1{
+    width: 380px;
+height: 40px;
+top: 216px;
+left: 444px;
+opacity: 1;
+border-radius: 20px;
+background-color: black;
+color: white;
+padding: 10px;
+margin-left: 240px;
+
+  }
+  .btn3{
+    width: 116px;
+height: 63px;
+border-radius:20px ;
+background-color: #0D0D5B;
+color: white;
+margin-right: 150px;
+
+
+  }
+
+  .btn3:hover{
+background-color: rgb(31, 75, 165);
+  }
+  .pop{
+    width: 109px;
+height: 39px;
+color: #e65100;
+padding: 106px;
+align-items: center;
+font-size: 25px;
+
+
+
+  }
+  .dde{
+    width: 1550px;
+    height: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+  }
+  
